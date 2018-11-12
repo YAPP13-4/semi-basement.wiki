@@ -62,7 +62,7 @@ google oauth 2.0 을 이용한 방식, 구글 로그인 기능을 연동해서 �
 ### Sign out flow
 나중에 생각하자...
 
-### 백개발자의 덧붙임(SkynI25)
+#### 백개발자의 덧붙임(SkynI25)
 백에서 진행한 방식은 logout api가 실행되면 유저 컬럼내 access_Token 값을 null 로 바꾸어 줌.<br /> 로그아웃한 유저는 token 값이 없기 때문에 다른 기능에 접근하지 못함
 <br/>
 <br/>
