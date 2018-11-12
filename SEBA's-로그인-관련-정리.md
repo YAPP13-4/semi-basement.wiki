@@ -27,7 +27,9 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 2. response로 무언가를 받는다.(TODO: '무언가'가 무엇인지 정확이 정리하기)
     > `access token`을 받아야 하고, `refresh token`도 받아야 하는데 response에는 없다.
 3. back-end에서 필요로 하는 데이터를 post로 넘긴다.
-    > [react-google-login](https://www.npmjs.com/package/react-google-login#onsuccess-callback)
+    > 1. [react-google-login](https://www.npmjs.com/package/react-google-login#onsuccess-callback) *라이브러리* 
+    > 우리가 클라이언트에서 쓰는 라이브러리에 의하면, `Authorization` header에 `tokenId`를 넣어 서버로 넘기라고 한다. (jwt기반인듯)
+    > 2. `email, name, googleId`: 기태님이 요청하신 정보들도 넘겨주기 (회원가입시에만?)
 4. back-end는 받은 데이터를 
     4-1. DB에 인서트하거나(sign up)
     4-2. 이미 있는 유저 (sign in)
