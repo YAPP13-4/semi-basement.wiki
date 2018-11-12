@@ -46,7 +46,7 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 
 ### Sign out flow
 나중에 생각하자...
-> 백에서 진행한 방식은 logout api가 실행되면 유저 컬럼내 access_Token 값을 null 로 바꾸어 줌. 로그아웃한 유저는 token 값이 없기 때문에 다른 기능에 접근하지 못함
+> 백에서 진행한 방식은 logout api가 실행되면 유저 컬럼내 access_Token 값을 null 로 바꾸어 줌. 로그아웃한 유저는 token 값이 없기 때문에 다른 기능에 접근하지 못함 - SkynI25
 <br/>
 <br/>
 
