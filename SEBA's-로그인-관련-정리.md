@@ -5,6 +5,7 @@
 Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다. 
 
 <br/>
+<br/>
 
 ### 우리의 로그인 방식 :
 > jwt 인가, session인가.. 아니면 그 무엇인가... (스터디 필요)
@@ -17,6 +18,7 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 기태님 말씀으로는 프론트에서 백으로 `email, name, googleId`를 데이터를 넘기면 된다고 한다.
 > 과연 그게 끝일까...? 토큰 이런거 뭐 넘겨야 하지 않나...? (스터디 필요)
 
+<br/>
 <br/>
 
 ### Sign up/in flow
