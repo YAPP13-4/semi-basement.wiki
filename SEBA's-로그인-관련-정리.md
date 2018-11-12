@@ -4,6 +4,7 @@
 로그인 매커니즘에서 `OAuth`, `redirection`, `token` 관리 등에 대한 issue가 많았다.  
 Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다. 
 
+<br/>
 
 ### 우리의 로그인 방식 :
 > jwt 인가, session인가.. 아니면 그 무엇인가... (스터디 필요)
