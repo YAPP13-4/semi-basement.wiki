@@ -10,7 +10,8 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 ### 우리의 로그인 방식 :
 > jwt 인가, session인가.. 아니면 그 무엇인가... (스터디 필요)
 
-
+<br/>
+<br/>
 
 ### back-end에 회원가입 또는 로그인시 넘기는 데이터
 **api : GET / something....**
