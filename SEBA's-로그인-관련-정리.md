@@ -8,11 +8,15 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 ### 우리의 로그인 방식 :
 > jwt 인가, session인가.. 아니면 그 무엇인가... (스터디 필요)
 
+
+
 ### back-end에 회원가입 또는 로그인시 넘기는 데이터
 **api : GET / something....**
 
 기태님 말씀으로는 프론트에서 백으로 `email, name, googleId`를 데이터를 넘기면 된다고 한다.
 > 과연 그게 끝일까...? 토큰 이런거 뭐 넘겨야 하지 않나...? (스터디 필요)
+
+
 
 
 ### Sign up/in flow
@@ -26,8 +30,12 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
     4-2. 이미 있는 유저 (sign in)
 5. 로그인이 확인이 되었다면 무언가를 해준다. ('무언가'가 무엇일까... 아마 로그인 되었다는 2xx응답과, 클라이언트에게 access권한을 주는 '무엇'이겠지...?)
 
+
+
 ### Sign out flow
 나중에 생각하자...
+
+
 
 #### 이해한 부분을 정리해 보았는데, 질문들이 아직 많다.
 > https://github.com/livelikeabel/make-note-with-markdown/blob/master/utils/login-study.md
