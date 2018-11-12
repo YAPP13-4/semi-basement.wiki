@@ -26,6 +26,7 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 1. `client id`를 가지고 google에 로그인 요청을 보낸다.
 2. response로 무언가를 받는다.(TODO: '무언가'가 무엇인지 정확이 정리하기)
     > response로 `access token`, `googleId`, `profileObj`,`tokenId`등을 받고 있다.
+    >
     > `refresh token`도 받아야 하는데 response에는 없다.
 3. back-end에서 필요로 하는 데이터를 post로 넘긴다.
     > 1. [react-google-login](https://www.npmjs.com/package/react-google-login#onsuccess-callback) *라이브러리* 
