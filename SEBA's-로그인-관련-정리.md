@@ -18,7 +18,9 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 ### Sign up/in flow
 1. `client id`를 가지고 google에 로그인 요청을 보낸다.
 2. response로 무언가를 받는다.(TODO: '무언가'가 무엇인지 정확이 정리하기)
+    > `access token`을 받아야 하고, `refresh token`도 받아야 하는데 response에는 없다.
 3. back-end에서 필요로 하는 데이터를 post로 넘긴다.
+    > [react-google-login](https://www.npmjs.com/package/react-google-login#onsuccess-callback)
 4. back-end는 받은 데이터를 
     4-1. DB에 인서트하거나(sign up)
     4-2. 이미 있는 유저 (sign in)
@@ -27,6 +29,7 @@ Front와 Back 을 나눠서 각각 Login Flow에 대해 정리한다.
 ### Sign out flow
 나중에 생각하자...
 
-
+#### 이해한 부분을 정리해 보았는데, 질문들이 아직 많다.
+> https://github.com/livelikeabel/make-note-with-markdown/blob/master/utils/login-study.md
 
 
